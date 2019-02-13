@@ -6,17 +6,17 @@ Application
 Application prototype.
 
 ## getBase
-`Application.getBase()`
-`type: method`
+``Application.getBase()``
+``type: method``
 
-`Get application base path`
+``Get application base path``
 
-// cwd: /home/game/ pomelo start // app.getBase() -> /home/game
+`// cwd: /home/game/ pomelo start // app.getBase() -> /home/game`
 
-Source
-Application.getBase = function() {
-  return this.get(Constants.Reserved.BASE);
-};
+`Source`
+`Application.getBase = function() {`
+  `return this.get(Constants.Reserved.BASE);`
+`};`
 filter
 Application.filter()
 type: method
