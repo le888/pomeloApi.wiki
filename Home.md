@@ -15,7 +15,7 @@ Application prototype.
 
 `Source`
 `Application.getBase = function() {`
-  `return this.get(Constants.Reserved.BASE);`
+  return this.get(Constants.Reserved.BASE);
 `};`
 filter
 Application.filter()
