@@ -1,24 +1,15 @@
-Wayback Machine
-  
- 
-http://pomelo.netease.com/api.html
-APR	JUN	JUL
-Previous capture	14	Next capture
-2017	2018	2019
-67 captures
-27 Nov 2012 - 14 Jun 2018
- About this capture
+
 gitHub:http://github.com/NetEase/pomelo
 HomeApiDemoCommunityWikiForum
 pomelo0.8.0
 Application
 Application prototype.
 
-getBase
-Application.getBase()
-type: method
+## getBase
+`Application.getBase()`
+`type: method`
 
-Get application base path
+`Get application base path`
 
 // cwd: /home/game/ pomelo start // app.getBase() -> /home/game
 
